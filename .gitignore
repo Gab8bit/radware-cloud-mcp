@@ -1,0 +1,31 @@
+# Credentials: never in the repository
+.env
+.env.*
+!.env.example
+
+# Radware material: redistribution rights not verified
+docs/spec/
+*.pdf
+
+# Initial prototype, replaced by src/radware_cloud_mcp
+/radware_mcp.py
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# System and editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+.claude/
