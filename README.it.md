@@ -6,9 +6,9 @@ Server [MCP](https://modelcontextprotocol.io) locale che permette a Claude di an
 WAF e gli attacchi Web DDoS registrati da Radware Cloud Services, e di produrre
 rapporti nella lingua che preferisci.
 
-[![Demo animata: Claude risponde a domande su attacchi Web DDoS ed eventi WAF e prepara un rapporto](docs/media/demo-it.gif)](docs/media/demo-it.mp4)
+[![Demo animata: Claude risponde a domande su attacchi Web DDoS ed eventi WAF e prepara un rapporto](docs/media/demo-it.gif)](https://cdn.jsdelivr.net/gh/Gab8bit/radware-cloud-mcp@main/docs/media/demo-it.mp4)
 
-**[Guarda la demo di 30 secondi con audio](docs/media/demo-it.mp4)**. Illustrazione animata con dati di esempio.
+**[Guarda la demo di 30 secondi con audio](https://cdn.jsdelivr.net/gh/Gab8bit/radware-cloud-mcp@main/docs/media/demo-it.mp4)**. Illustrazione animata con dati di esempio.
 
 - **Sola lettura.** Può eseguire soltanto sette operazioni di lettura, elencate nel codice.
 - **Numeri calcolati dal codice.** Totali, confronti e criticità non sono stimati dal modello.
