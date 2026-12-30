@@ -17,3 +17,4 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and 
 - Comparison between two periods and rules to identify findings.
 - Tests with a simulated API, code checks with ruff and GitHub Actions.
 - Documentation in English and Italian.
+- Animated demo with sample data, in English and Italian.
